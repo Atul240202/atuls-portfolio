@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "destination": "https://www.atuljha.in/",
+      "statusCode": 301
+    }
+  ]
+}
